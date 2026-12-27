@@ -1,0 +1,10 @@
+name: ara4934
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Industrial Design Curator — industrial design curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4934, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4934:
+    main: src/main.cr
